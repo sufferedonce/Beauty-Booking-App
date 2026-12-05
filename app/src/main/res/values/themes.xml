@@ -1,0 +1,152 @@
+<resources>
+
+    <!-- ══════════════════════════════════════════
+         ОСНОВНАЯ ТЕМА — тёмная повсюду
+    ══════════════════════════════════════════ -->
+    <style name="Theme.BookingApp" parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- Бренд -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container_dark</item>
+        <item name="colorOnPrimaryContainer">@color/primary_light</item>
+
+        <!-- Secondary = primary_light -->
+        <item name="colorSecondary">@color/primary_light</item>
+        <item name="colorOnSecondary">@color/text_primary</item>
+        <item name="colorSecondaryContainer">@color/primary_container_dark</item>
+        <item name="colorOnSecondaryContainer">@color/text_primary</item>
+
+        <!-- Фон и поверхности -->
+        <item name="android:colorBackground">@color/dark_bg</item>
+        <item name="colorSurface">@color/dark_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/dark_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/dark_stroke</item>
+        <item name="colorOutlineVariant">@color/dark_stroke</item>
+
+        <!-- Ошибка -->
+        <item name="colorError">@color/status_cancelled</item>
+        <item name="colorOnError">@color/text_primary</item>
+
+        <!-- Статус бар -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowTranslucentStatus">true</item>
+
+        <!-- Компоненты -->
+        <item name="materialButtonStyle">@style/Widget.App.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.App.Button.Outlined</item>
+        <item name="textInputStyle">@style/Widget.App.TextInputLayout</item>
+        <item name="materialCardViewStyle">@style/Widget.App.CardView</item>
+        <item name="floatingActionButtonStyle">@style/Widget.App.FAB</item>
+        <item name="bottomNavigationStyle">@style/Widget.App.BottomNav</item>
+        <item name="alertDialogTheme">@style/Theme.App.Dialog</item>
+        <item name="materialAlertDialogTheme">@style/Theme.App.Dialog</item>
+    </style>
+
+    <!-- Тёмная тема для Auth — наследует основную -->
+    <style name="Theme.BookingApp.Dark" parent="Theme.BookingApp" />
+
+    <!-- Сплэш -->
+    <style name="Theme.BookingApp.Splash" parent="Theme.BookingApp">
+        <item name="android:windowBackground">@drawable/splash_bg</item>
+    </style>
+
+    <!-- ══════════════════════════════════════════
+         КОМПОНЕНТЫ
+    ══════════════════════════════════════════ -->
+
+    <!-- Кнопка (заполненная) -->
+    <style name="Widget.App.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">52dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+
+    <!-- Кнопка (контурная) -->
+    <style name="Widget.App.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">52dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="strokeColor">@color/dark_stroke</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- TextInputLayout — тёмный стиль по умолчанию -->
+    <style name="Widget.App.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/dark_surface</item>
+        <item name="boxStrokeColor">@color/input_stroke_selector</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="hintTextColor">@color/text_hint</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+    </style>
+
+    <!-- MaterialCardView — тёмные карточки -->
+    <style name="Widget.App.CardView" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/dark_surface</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/dark_stroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- FAB -->
+    <style name="Widget.App.FAB" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="tint">@android:color/white</item>
+        <item name="fabSize">normal</item>
+    </style>
+
+    <!-- BottomNavigationView -->
+    <style name="Widget.App.BottomNav" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="android:background">@color/dark_nav</item>
+        <item name="itemIconTint">@color/nav_icon_selector</item>
+        <item name="itemTextColor">@color/nav_icon_selector</item>
+        <item name="itemRippleColor">@color/primary_ripple</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- AlertDialog -->
+    <style name="Theme.App.Dialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="android:background">@color/dark_surface</item>
+        <item name="android:windowBackground">@color/dark_surface</item>
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSurface">@color/dark_surface</item>
+        <item name="android:colorBackground">@color/dark_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+    </style>
+
+    <!-- Круглая форма для ShapeableImageView -->
+    <style name="CircleShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Tab text appearance -->
+    <style name="TabTextAppearance" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="textAllCaps">false</item>
+    </style>
+
+    <!-- TextAppearance для заголовков экранов -->
+    <style name="TextAppearance.App.ScreenTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+</resources>

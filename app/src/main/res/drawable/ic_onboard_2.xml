@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding 2: Phone with calendar — Online booking -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Soft glow circle -->
+    <path android:pathData="M120,120 m-92,0 a92,92 0 1,0 184,0 a92,92 0 1,0 -184,0"
+        android:fillColor="#22FFFFFF"/>
+
+    <!-- Phone frame -->
+    <path android:pathData="M78,28 L162,28 Q172,28 172,38 L172,202 Q172,212 162,212 L78,212 Q68,212 68,202 L68,38 Q68,28 78,28 Z"
+        android:strokeWidth="7"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#20FFFFFF"/>
+
+    <!-- Screen area -->
+    <path android:pathData="M76,56 L164,56 L164,190 L76,190 Z"
+        android:fillColor="#18FFFFFF"/>
+
+    <!-- Top notch -->
+    <path android:pathData="M112,36 m-10,0 a10,5 0 1,0 20,0 a10,5 0 1,0 -20,0"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Home indicator -->
+    <path android:pathData="M108,200 L132,200"
+        android:strokeWidth="4"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Calendar outer box -->
+    <path android:pathData="M88,72 L152,72 Q156,72 156,76 L156,148 Q156,152 152,152 L88,152 Q84,152 84,148 L84,76 Q84,72 88,72 Z"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#25FFFFFF"/>
+
+    <!-- Calendar top bar -->
+    <path android:pathData="M84,84 L156,84"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"/>
+
+    <!-- Calendar tab left -->
+    <path android:pathData="M98,66 L98,78"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Calendar tab right -->
+    <path android:pathData="M142,66 L142,78"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Grid dots row 1 -->
+    <path android:pathData="M97,97 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" android:fillColor="#AAFFFFFF"/>
+    <path android:pathData="M115,97 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" android:fillColor="#AAFFFFFF"/>
+    <path android:pathData="M133,97 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" android:fillColor="#AAFFFFFF"/>
+    <path android:pathData="M147,97 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" android:fillColor="#AAFFFFFF"/>
+
+    <!-- Grid dots row 2 -->
+    <path android:pathData="M97,112 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" android:fillColor="#AAFFFFFF"/>
+    <path android:pathData="M147,112 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" android:fillColor="#AAFFFFFF"/>
+
+    <!-- Highlighted selected date cell (white filled) -->
+    <path android:pathData="M107,104 L127,104 Q131,104 131,108 L131,124 Q131,128 127,128 L107,128 Q103,128 103,124 L103,108 Q103,104 107,104 Z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Checkmark on selected date (colored) -->
+    <path android:pathData="M109,116 L115,122 L127,110"
+        android:strokeWidth="4"
+        android:strokeColor="#4F46E5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Grid dots row 3 -->
+    <path android:pathData="M97,138 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" android:fillColor="#AAFFFFFF"/>
+    <path android:pathData="M115,138 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" android:fillColor="#AAFFFFFF"/>
+    <path android:pathData="M147,138 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" android:fillColor="#AAFFFFFF"/>
+
+    <!-- 4-pointed star top right -->
+    <path android:pathData="M188,44 L191,53 L200,56 L191,59 L188,68 L185,59 L176,56 L185,53 Z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Small star left -->
+    <path android:pathData="M38,100 L40,106 L46,108 L40,110 L38,116 L36,110 L30,108 L36,106 Z"
+        android:fillColor="#CCFFFFFF"/>
+
+    <!-- Tiny star bottom right -->
+    <path android:pathData="M198,178 L200,183 L205,185 L200,187 L198,192 L196,187 L191,185 L196,183 Z"
+        android:fillColor="#AAFFFFFF"/>
+
+    <!-- Decorative dots -->
+    <path android:pathData="M210,92 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" android:fillColor="#80FFFFFF"/>
+    <path android:pathData="M27,60 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"  android:fillColor="#66FFFFFF"/>
+    <path android:pathData="M215,152 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" android:fillColor="#60FFFFFF"/>
+    <path android:pathData="M30,170 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"  android:fillColor="#55FFFFFF"/>
+
+</vector>

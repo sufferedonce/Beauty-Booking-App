@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/clientHomeFragment"
+        android:icon="@drawable/ic_search"
+        android:title="Главная" />
+
+    <item
+        android:id="@+id/clientAppointmentsFragment"
+        android:icon="@drawable/ic_calendar"
+        android:title="Записи" />
+
+    <item
+        android:id="@+id/chatListFragment"
+        android:icon="@drawable/ic_chat"
+        android:title="Чат" />
+
+    <item
+        android:id="@+id/clientProfileFragment"
+        android:icon="@drawable/ic_person"
+        android:title="Профиль" />
+
+</menu>

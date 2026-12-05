@@ -1,0 +1,40 @@
+<resources>
+    <!-- ── Бренд ──────────────────────────────── -->
+    <color name="primary">#6366F1</color>
+    <color name="primary_light">#818CF8</color>
+    <color name="primary_dark">#4F46E5</color>
+    <color name="primary_container_dark">#1E1E3A</color>
+    <color name="primary_ripple">#336366F1</color>
+
+    <!-- ── Тёмный UI ──────────────────────────── -->
+    <color name="dark_bg">#0F0F13</color>
+    <color name="dark_surface">#1A1A23</color>
+    <color name="dark_surface_variant">#252535</color>
+    <color name="dark_stroke">#2E2E45</color>
+    <color name="dark_nav">#12121C</color>
+    <color name="dark_divider">#1F1F30</color>
+
+    <!-- ── Текст ──────────────────────────────── -->
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_hint">#475569</color>
+
+    <!-- ── Светлый UI (WelcomeActivity) ──────── -->
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="divider">#E2E8F0</color>
+
+    <!-- ── Статусы ────────────────────────────── -->
+    <color name="status_pending">#F59E0B</color>
+    <color name="status_confirmed">#22C55E</color>
+    <color name="status_cancelled">#EF4444</color>
+    <color name="status_pending_bg">#1F1800</color>
+    <color name="status_confirmed_bg">#0D2010</color>
+    <color name="status_cancelled_bg">#200A0A</color>
+
+    <!-- ── Категории (иконки) ─────────────────── -->
+    <color name="cat_beauty">#EC4899</color>
+    <color name="cat_fitness">#10B981</color>
+    <color name="cat_auto">#3B82F6</color>
+    <color name="cat_other">#8B5CF6</color>
+</resources>

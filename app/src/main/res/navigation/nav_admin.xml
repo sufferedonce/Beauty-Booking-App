@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/adminDashboardFragment">
+
+    <fragment
+        android:id="@+id/adminDashboardFragment"
+        android:name="com.example.bookingapp.admin.AdminDashboardFragment"
+        android:label="Дашборд"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit" />
+
+    <fragment
+        android:id="@+id/adminAppointmentsFragment"
+        android:name="com.example.bookingapp.appointments.BusinessAppointmentsFragment"
+        android:label="Записи"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit" />
+
+    <fragment
+        android:id="@+id/adminMastersFragment"
+        android:name="com.example.bookingapp.admin.AdminMastersFragment"
+        android:label="Мастера"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit" />
+
+    <fragment
+        android:id="@+id/adminServicesFragment"
+        android:name="com.example.bookingapp.admin.AdminServicesFragment"
+        android:label="Услуги"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit" />
+
+    <fragment
+        android:id="@+id/chatListFragment"
+        android:name="com.example.bookingapp.chat.ChatListFragment"
+        android:label="Чат"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit" />
+
+    <fragment
+        android:id="@+id/adminProfileFragment"
+        android:name="com.example.bookingapp.admin.AdminProfileFragment"
+        android:label="Профиль"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit">
+        <action
+            android:id="@+id/action_adminProfile_to_services"
+            app:destination="@id/adminServicesFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit" />
+    </fragment>
+
+</navigation>

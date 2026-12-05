@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding 3: Bell with notification — Track & control -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Soft glow circle -->
+    <path android:pathData="M120,120 m-92,0 a92,92 0 1,0 184,0 a92,92 0 1,0 -184,0"
+        android:fillColor="#22FFFFFF"/>
+
+    <!-- Bell body -->
+    <path android:pathData="M120,55 C95,55 75,76 75,102 L75,140 Q75,148 68,155 L172,155 Q165,148 165,140 L165,102 C165,76 145,55 120,55 Z"
+        android:strokeWidth="7"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#28FFFFFF"/>
+
+    <!-- Bell clapper (bottom hanging part) -->
+    <path android:pathData="M108,155 Q108,168 120,168 Q132,168 132,155"
+        android:strokeWidth="7"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Bell top stem -->
+    <path android:pathData="M120,45 L120,58"
+        android:strokeWidth="6"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Notification badge (red dot) -->
+    <path android:pathData="M152,68 m-16,0 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0"
+        android:fillColor="#EF4444"/>
+    <path android:pathData="M152,68 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"
+        android:fillColor="#F87171"/>
+    <!-- Exclamation mark on badge -->
+    <path android:pathData="M152,60 L152,68"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+    <path android:pathData="M152,72 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Sound wave arcs left -->
+    <path android:pathData="M64,90 Q52,110 64,130"
+        android:strokeWidth="5"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+    <path android:pathData="M50,82 Q32,110 50,138"
+        android:strokeWidth="4"
+        android:strokeColor="#88FFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Sound wave arcs right -->
+    <path android:pathData="M176,90 Q188,110 176,130"
+        android:strokeWidth="5"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+    <path android:pathData="M190,82 Q208,110 190,138"
+        android:strokeWidth="4"
+        android:strokeColor="#88FFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+    <!-- 4-pointed star top left -->
+    <path android:pathData="M52,46 L55,55 L64,58 L55,61 L52,70 L49,61 L40,58 L49,55 Z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- 4-pointed star bottom right -->
+    <path android:pathData="M196,170 L198,177 L205,179 L198,181 L196,188 L194,181 L187,179 L194,177 Z"
+        android:fillColor="#CCFFFFFF"/>
+
+    <!-- Small star top right area -->
+    <path android:pathData="M196,50 L198,56 L204,58 L198,60 L196,66 L194,60 L188,58 L194,56 Z"
+        android:fillColor="#AAFFFFFF"/>
+
+    <!-- Decorative dots -->
+    <path android:pathData="M30,160 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"
+        android:fillColor="#80FFFFFF"/>
+    <path android:pathData="M218,80 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"
+        android:fillColor="#70FFFFFF"/>
+    <path android:pathData="M22,110 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"
+        android:fillColor="#55FFFFFF"/>
+    <path android:pathData="M215,170 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"
+        android:fillColor="#60FFFFFF"/>
+
+</vector>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/masterHomeFragment">
+
+    <fragment
+        android:id="@+id/masterHomeFragment"
+        android:name="com.example.bookingapp.master.MasterHomeFragment"
+        android:label="Расписание"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit" />
+
+    <fragment
+        android:id="@+id/masterAppointmentsFragment"
+        android:name="com.example.bookingapp.master.MasterAppointmentsFragment"
+        android:label="Записи"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit" />
+
+    <fragment
+        android:id="@+id/chatListFragment"
+        android:name="com.example.bookingapp.chat.ChatListFragment"
+        android:label="Чат"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit" />
+
+    <fragment
+        android:id="@+id/masterStatsFragment"
+        android:name="com.example.bookingapp.master.MasterStatsFragment"
+        android:label="Статистика"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit" />
+
+    <fragment
+        android:id="@+id/masterProfileFragment"
+        android:name="com.example.bookingapp.master.MasterProfileFragment"
+        android:label="Профиль"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit" />
+
+</navigation>

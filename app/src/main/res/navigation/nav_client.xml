@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/clientHomeFragment">
+
+    <!-- Главный — список бизнесов по категориям -->
+    <fragment
+        android:id="@+id/clientHomeFragment"
+        android:name="com.example.bookingapp.client.ClientHomeFragment"
+        android:label="Главная"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit" />
+
+    <!-- Мои записи -->
+    <fragment
+        android:id="@+id/clientAppointmentsFragment"
+        android:name="com.example.bookingapp.appointments.ClientAppointmentsFragment"
+        android:label="Записи"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit" />
+
+    <!-- Чат -->
+    <fragment
+        android:id="@+id/chatListFragment"
+        android:name="com.example.bookingapp.chat.ChatListFragment"
+        android:label="Чат"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit" />
+
+    <!-- Профиль -->
+    <fragment
+        android:id="@+id/clientProfileFragment"
+        android:name="com.example.bookingapp.client.ClientProfileFragment"
+        android:label="Профиль"
+        app:enterAnim="@anim/nav_enter"
+        app:exitAnim="@anim/nav_exit" />
+
+</navigation>

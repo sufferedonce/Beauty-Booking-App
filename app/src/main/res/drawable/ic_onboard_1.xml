@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding 1: Scissors + sparkles — Beauty & Salons -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Soft glow circle -->
+    <path android:pathData="M120,120 m-92,0 a92,92 0 1,0 184,0 a92,92 0 1,0 -184,0"
+        android:fillColor="#22FFFFFF"/>
+
+    <!-- Handle ring 1 (top-left) -->
+    <path android:pathData="M42,78 m-18,0 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0"
+        android:strokeWidth="8"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"/>
+
+    <!-- Handle ring 2 (bottom-left) -->
+    <path android:pathData="M42,162 m-18,0 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0"
+        android:strokeWidth="8"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"/>
+
+    <!-- Blade 1: upper-left handle → lower-right tip (crosses at center) -->
+    <path android:pathData="M56,84 L192,152"
+        android:strokeWidth="9"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Blade 2: lower-left handle → upper-right tip (crosses at center) -->
+    <path android:pathData="M56,156 L192,88"
+        android:strokeWidth="9"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Pivot screw -->
+    <path android:pathData="M120,120 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- 4-pointed star sparkle — top right large -->
+    <path android:pathData="M180,36 L183,46 L193,49 L183,52 L180,62 L177,52 L167,49 L177,46 Z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- 4-pointed star sparkle — right medium -->
+    <path android:pathData="M212,108 L214,115 L221,117 L214,119 L212,126 L210,119 L203,117 L210,115 Z"
+        android:fillColor="#CCFFFFFF"/>
+
+    <!-- 4-pointed star sparkle — top small -->
+    <path android:pathData="M144,22 L146,28 L152,30 L146,32 L144,38 L142,32 L136,30 L142,28 Z"
+        android:fillColor="#AAFFFFFF"/>
+
+    <!-- Small sparkle — bottom right -->
+    <path android:pathData="M202,170 L204,175 L209,177 L204,179 L202,184 L200,179 L195,177 L200,175 Z"
+        android:fillColor="#99FFFFFF"/>
+
+    <!-- Decorative dots -->
+    <path android:pathData="M204,62 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"
+        android:fillColor="#80FFFFFF"/>
+    <path android:pathData="M218,145 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"
+        android:fillColor="#66FFFFFF"/>
+    <path android:pathData="M25,105 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"
+        android:fillColor="#55FFFFFF"/>
+    <path android:pathData="M32,42 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"
+        android:fillColor="#60FFFFFF"/>
+
+    <!-- Shine lines near top tip -->
+    <path android:pathData="M196,82 L202,76"
+        android:strokeWidth="3.5"
+        android:strokeColor="#BBFFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+    <path android:pathData="M200,90 L207,88"
+        android:strokeWidth="3.5"
+        android:strokeColor="#AAFFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+    <path android:pathData="M192,76 L191,69"
+        android:strokeWidth="3.5"
+        android:strokeColor="#AAFFFFFF"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+</vector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Круглый фон -->
+    <path
+        android:pathData="M50,50m-45,0a45,45 0 1,0 90,0a45,45 0 1,0 -90,0"
+        android:fillColor="#33FFFFFF" />
+    <!-- Буква B -->
+    <path
+        android:pathData="M35,25 L35,75 L55,75 C65,75 72,68 72,60 C72,54 68,50 63,48 C67,46 70,42 70,36 C70,30 64,25 55,25 Z M45,45 L45,33 L54,33 C58,33 61,36 61,39 C61,42 58,45 54,45 Z M45,67 L45,53 L56,53 C61,53 63,56 63,60 C63,64 60,67 56,67 Z"
+        android:fillColor="#FFFFFF" />
+</vector>
