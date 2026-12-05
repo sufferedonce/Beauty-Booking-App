@@ -59,18 +59,6 @@ cd BeautyBook
 
 > OTP codes are generated locally for demonstration purposes; no real SMS gateway is connected.
 
-## Project structure
-
-<!-- Adjust to match the real package layout -->
-```
-app/src/main/java/.../beautybook/
-├── activities/     # screens (client and admin)
-├── adapters/       # RecyclerView adapters
-├── database/       # SQLite helper and DAO-style classes
-├── models/         # data classes (User, Service, Booking, ...)
-└── utils/          # helpers (OTP, validation, date formatting)
-```
-
 ## Roadmap
 
 - [ ] Migrate the data layer from raw SQLite to Room
