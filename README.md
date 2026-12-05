@@ -3,7 +3,7 @@
 **Android app for booking beauty-salon appointments, with separate client and admin roles, OTP login and an analytics dashboard.**
 
 ![Platform](https://img.shields.io/badge/platform-Android-3DDC84?logo=android&logoColor=white)
-![Language](https://img.shields.io/badge/language-Java-ED8B00?logo=openjdk&logoColor=white)
+![Language](https://img.shields.io/badge/language-Java-ED8B00?logo=openjdk&logoColor=white,https://img.shields.io/badge/language-Kotlin-7F52FF?logo=kotlin&logoColor=white)
 ![Database](https://img.shields.io/badge/database-SQLite-003B57?logo=sqlite&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
