@@ -4,7 +4,7 @@
 
 ![Platform](https://img.shields.io/badge/platform-Android-3DDC84?logo=android&logoColor=white)
 ![Language](https://img.shields.io/badge/language-Java-ED8B00?logo=openjdk&logoColor=whitehttps://img.shields.io/badge/language-Kotlin-7F52FF?logo=kotlin&logoColor=white)![Kotlin](https://img.shields.io/badge/language-Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![Database](https://img.shields.io/badge/database-SQLite-003B57?logo=sqlite&logoColor=white)
+![Database](https://img.shields.io/badge/database-SQLite-003B57?logo=sqlite&logoColor=white)![Firebase](https://img.shields.io/badge/Backend-Firebase-FFCA28?logo=firebase&logoColor=black)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
 BeautyBook was built as a diploma project. It covers the full booking flow: a client picks a service, a master and a time slot, and the salon administrator manages bookings and tracks business statistics.
