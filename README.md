@@ -9,14 +9,6 @@
 
 BeautyBook was built as a diploma project. It covers the full booking flow: a client picks a service, a master and a time slot, and the salon administrator manages bookings and tracks business statistics.
 
-## Screenshots
-
-| Login (OTP) | Service selection | Booking | Admin dashboard |
-|:---:|:---:|:---:|:---:|
-| ![](docs/screenshots/login.png) | ![](docs/screenshots/services.png) | ![](docs/screenshots/booking.png) | ![](docs/screenshots/dashboard.png) |
-
-## Features
-
 ### For clients
 - Sign-in with a one-time password (OTP)
 - Browse services and masters
