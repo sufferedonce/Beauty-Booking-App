@@ -49,16 +49,6 @@ cd BeautyBook
 3. Select an emulator or a connected device.
 4. Press **Run ▶**.
 
-### Test accounts
-
-<!-- Fill in with your demo credentials, or remove this section -->
-| Role | Login | Password / OTP |
-|---|---|---|
-| Client | `...` | `...` |
-| Admin | `...` | `...` |
-
-> OTP codes are generated locally for demonstration purposes; no real SMS gateway is connected.
-
 ## Roadmap
 
 - [ ] Migrate the data layer from raw SQLite to Room
