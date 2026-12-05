@@ -90,8 +90,4 @@ app/src/main/java/.../beautybook/
 ## Author
 
 **Zack** — Shymkent, Kazakhstan
-GitHub: [@your-username](https://github.com/your-username)
-
-## License
-
-Distributed under the MIT License. See [LICENSE](LICENSE) for details.
+GitHub: [@sufferedonce](https://github.com/sufferedonce)
