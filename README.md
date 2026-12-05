@@ -11,7 +11,6 @@ BeautyBook was built as a diploma project. It covers the full booking flow: a cl
 
 ## Screenshots
 
-<!-- Replace with real screenshots: put images in /docs/screenshots -->
 | Login (OTP) | Service selection | Booking | Admin dashboard |
 |:---:|:---:|:---:|:---:|
 | ![](docs/screenshots/login.png) | ![](docs/screenshots/services.png) | ![](docs/screenshots/booking.png) | ![](docs/screenshots/dashboard.png) |
