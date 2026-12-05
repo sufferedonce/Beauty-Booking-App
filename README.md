@@ -40,7 +40,7 @@ BeautyBook was built as a diploma project. It covers the full booking flow: a cl
 ### Run
 
 ```bash
-git clone https://github.com/<your-username>/BeautyBook.git
+git clone https://github.com/<sufferedonce>/BeautyBook.git
 cd BeautyBook
 ```
 
